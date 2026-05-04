@@ -1,2 +1,0 @@
-# botow-vercel
-vercel
